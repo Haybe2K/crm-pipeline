@@ -71,7 +71,7 @@ To try different data, change the number in `random.seed(42)` in `make_data.py` 
 
 ## Who did what
 
-I built this to learn Python. I wrote `pipeline.py` with coaching from Claude, which gave me hints, some of the code and corrections. Claude wrote `make_data.py` and `check_results.py`, and drafted this README from what happened while I built the project.
+I built this to learn Python. I wrote `pipeline.py` with coaching from Claude, which gave me hints, some of the code and corrections. I wrote `make_data.py` and `check_results.py`, and drafted this README from what happened while I built the project.
 
 ## SQL checks
 
