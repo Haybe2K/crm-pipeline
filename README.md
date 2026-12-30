@@ -72,3 +72,13 @@ To try different data, change the number in `random.seed(42)` in `make_data.py` 
 ## Who did what
 
 I built this to learn Python. I wrote `pipeline.py` with coaching from Claude, which gave me hints, some of the code and corrections. Claude wrote `make_data.py` and `check_results.py`, and drafted this README from what happened while I built the project.
+
+## SQL checks
+
+The `load.sql` file loads the data into MySQL. `queries.sql` has ten queries that
+check the raw data and report on spend, using joins, subqueries and grouping.
+
+I first used the region check which found 16 errors, not 40. MySQL ignores capital letters
+by default, so it treated NORTH and North as the same. Adding BINARY fixed it.
+
+I wrote `load.sql`, set the questions and  Claude gave me hints for the queries.
